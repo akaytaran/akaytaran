@@ -1,0 +1,529 @@
+1
+00:00:02,560 --> 00:00:09,080
+Search interest for "AI drama" on YouTube
+is up twenty-seven times in one year.
+
+2
+00:00:09,120 --> 00:00:11,560
+New channels show up every day.
+
+3
+00:00:11,600 --> 00:00:16,680
+And half the videos in my feed tell
+me to start one before it's too late.
+
+4
+00:00:16,720 --> 00:00:17,960
+I'll be honest.
+
+5
+00:00:18,000 --> 00:00:20,280
+I almost started one myself.
+
+6
+00:00:20,320 --> 00:00:22,200
+I had the tools open.
+
+7
+00:00:22,240 --> 00:00:26,280
+Then I did what I always do
+before I spend a single credit:
+
+8
+00:00:26,320 --> 00:00:30,600
+I checked what the people who
+already started are actually making.
+
+9
+00:00:30,640 --> 00:00:35,000
+I looked at one hundred and
+thirty-four new AI drama channels.
+
+10
+00:00:35,040 --> 00:00:39,480
+The typical one is estimated to earn
+about seventy-eight dollars a month.
+
+11
+00:00:39,520 --> 00:00:42,520
+So what is really going
+on inside this trend?
+
+12
+00:00:42,560 --> 00:00:44,680
+I did not run a channel for this one.
+
+13
+00:00:44,720 --> 00:00:46,440
+I went through the numbers.
+
+14
+00:00:46,480 --> 00:00:48,520
+Here is what they say.
+
+15
+00:00:48,560 --> 00:00:49,960
+I'm the Worker Bee.
+
+16
+00:00:50,000 --> 00:00:55,080
+I build software, games and small
+online businesses with AI tools.
+
+17
+00:00:55,120 --> 00:01:01,080
+On this channel I try to give you the most accurate
+picture I can of the ways people earn online.
+
+18
+00:01:01,120 --> 00:01:03,400
+Sometimes I test a thing myself.
+
+19
+00:01:03,440 --> 00:01:07,880
+Sometimes, like today,
+I let the numbers speak.
+
+20
+00:01:07,920 --> 00:01:08,920
+One note.
+
+21
+00:01:08,960 --> 00:01:14,360
+This is my real voice, cloned with AI, so
+I can publish in English and in Turkish.
+
+22
+00:01:14,400 --> 00:01:18,367
+The face on the thumbnail is mine too.
+
+23
+00:01:19,200 --> 00:01:21,720
+First, the trend is real.
+
+24
+00:01:21,760 --> 00:01:29,320
+On Google Trends, YouTube searches for "AI drama"
+grew about twenty-seven times in twelve months.
+
+25
+00:01:29,360 --> 00:01:34,520
+In Turkey, the same search in
+Turkish grew about fifty-three times.
+
+26
+00:01:34,560 --> 00:01:36,440
+And the supply followed.
+
+27
+00:01:36,480 --> 00:01:44,360
+In November alone, I found at least fifty new AI drama
+channels that had already passed one thousand subscribers.
+
+28
+00:01:44,400 --> 00:01:49,640
+My tool only shows fifty results per
+search, so the real number is higher.
+
+29
+00:01:49,680 --> 00:01:53,820
+So demand is up, and a
+crowd is running toward it.
+
+30
+00:01:53,860 --> 00:01:56,680
+A worker bee asks a different question.
+
+31
+00:01:56,720 --> 00:01:58,920
+What does the crowd earn?
+
+32
+00:01:58,960 --> 00:02:00,520
+Here is how I checked.
+
+33
+00:02:00,560 --> 00:02:09,720
+I used vidIQ to find AI drama channels created after May
+first of this year, with at least one thousand subscribers.
+
+34
+00:02:09,760 --> 00:02:11,270
+Three searches.
+
+35
+00:02:11,310 --> 00:02:14,120
+One hundred and thirty-four
+different channels.
+
+36
+00:02:14,160 --> 00:02:16,360
+Two warnings before the numbers.
+
+37
+00:02:16,400 --> 00:02:20,520
+These are vidIQ's estimates,
+not the channels' real income.
+
+38
+00:02:20,560 --> 00:02:28,440
+And the tool shows the most visible channels first,
+so my sample probably looks better than reality.
+
+39
+00:02:28,480 --> 00:02:33,720
+Out of one hundred and thirty-four channels,
+eighty-two had an earnings estimate.
+
+40
+00:02:33,760 --> 00:02:36,320
+The channel in the middle:
+
+41
+00:02:36,360 --> 00:02:37,720
+about seventy-eight dollars a month.
+
+42
+00:02:37,760 --> 00:02:40,040
+More than half are under
+one hundred dollars.
+
+43
+00:02:40,080 --> 00:02:43,240
+Eleven are above one thousand.
+
+44
+00:02:43,280 --> 00:02:47,320
+The top one is estimated at around
+seven thousand dollars a month.
+
+45
+00:02:47,360 --> 00:02:50,280
+The other fifty-two had no estimate at all.
+
+46
+00:02:50,320 --> 00:02:53,640
+I can't tell you why, so I won't guess.
+
+47
+00:02:53,680 --> 00:02:56,200
+But the interesting part is not the middle.
+
+48
+00:02:56,240 --> 00:02:57,720
+It's the format.
+
+49
+00:02:57,760 --> 00:03:00,260
+Channels that mostly post Shorts:
+
+50
+00:03:00,300 --> 00:03:02,520
+about forty-one dollars a month.
+
+51
+00:03:02,560 --> 00:03:05,150
+Channels that mostly post long videos:
+
+52
+00:03:05,190 --> 00:03:07,090
+about two hundred and thirty.
+
+53
+00:03:07,130 --> 00:03:11,880
+Same trend, same tools, and more
+than five times the difference.
+
+54
+00:03:11,920 --> 00:03:13,390
+And that top channel?
+
+55
+00:03:13,430 --> 00:03:14,840
+Twelve videos.
+
+56
+00:03:14,880 --> 00:03:17,240
+Average length, eighty-one minutes.
+
+57
+00:03:17,280 --> 00:03:18,280
+Not clips.
+
+58
+00:03:18,320 --> 00:03:20,203
+Full stories.
+
+59
+00:03:22,400 --> 00:03:24,920
+Now, how do people make these?
+
+60
+00:03:24,960 --> 00:03:29,080
+Briefly, because you should
+know what the work looks like.
+
+61
+00:03:29,120 --> 00:03:31,400
+Step one, the script.
+
+62
+00:03:31,440 --> 00:03:36,680
+Most creators write it with a chat
+assistant like Claude or ChatGPT.
+
+63
+00:03:36,720 --> 00:03:38,200
+Not only the dialogue.
+
+64
+00:03:38,240 --> 00:03:40,280
+They write a series bible:
+
+65
+00:03:40,320 --> 00:03:46,040
+who the characters are, what they look like,
+what they wear, and what never changes.
+
+66
+00:03:46,080 --> 00:03:48,760
+Step two, reference images.
+
+67
+00:03:48,800 --> 00:03:54,120
+You generate every main character from
+several angles, plus the key locations.
+
+68
+00:03:54,160 --> 00:03:58,280
+These images are what keep a face
+the same from scene to scene.
+
+69
+00:03:58,320 --> 00:04:00,680
+Step three, the video model.
+
+70
+00:04:00,720 --> 00:04:06,220
+You give it the references and a prompt for
+each shot, ten to fifteen seconds at a time.
+
+71
+00:04:06,260 --> 00:04:11,560
+A ten-minute episode is forty
+to sixty separate clips.
+
+72
+00:04:11,600 --> 00:04:13,640
+Step four, the edit.
+
+73
+00:04:13,680 --> 00:04:17,640
+You put the clips in order, cut
+the mistakes and add subtitles.
+
+74
+00:04:17,680 --> 00:04:22,770
+And when you upload, you tick the box
+that says the content is AI-generated.
+
+75
+00:04:22,810 --> 00:04:27,320
+For realistic-looking people,
+that box is not optional.
+
+76
+00:04:27,360 --> 00:04:28,520
+It works.
+
+77
+00:04:28,560 --> 00:04:30,520
+But look at step three again.
+
+78
+00:04:30,560 --> 00:04:32,920
+That is where the money goes.
+
+79
+00:04:32,960 --> 00:04:35,080
+So let's read the receipt.
+
+80
+00:04:35,120 --> 00:04:38,920
+I priced this on my own
+Higgsfield account, today.
+
+81
+00:04:38,960 --> 00:04:43,560
+The cheaper video model costs
+twenty-five credits for ten seconds.
+
+82
+00:04:43,600 --> 00:04:46,120
+The premium one costs seventy.
+
+83
+00:04:46,160 --> 00:04:50,380
+My plan gives me one thousand
+credits for forty-nine dollars.
+
+84
+00:04:50,420 --> 00:04:53,480
+One sixty-second episode
+on the cheaper model:
+
+85
+00:04:53,520 --> 00:04:55,420
+one hundred and fifty credits.
+
+86
+00:04:55,460 --> 00:04:56,920
+About seven dollars.
+
+87
+00:04:56,960 --> 00:05:01,800
+Post one every day, and you spend around
+two hundred and twenty dollars a month.
+
+88
+00:05:01,840 --> 00:05:06,450
+The typical Shorts channel in my
+sample is estimated at forty-one.
+
+89
+00:05:06,490 --> 00:05:08,370
+One ten-minute episode:
+
+90
+00:05:08,410 --> 00:05:10,210
+fifteen hundred credits.
+
+91
+00:05:10,250 --> 00:05:12,120
+About seventy-four dollars.
+
+92
+00:05:12,160 --> 00:05:15,320
+And that assumes every
+shot works the first time.
+
+93
+00:05:15,360 --> 00:05:16,440
+It won't.
+
+94
+00:05:16,480 --> 00:05:19,960
+Four of those a month is close
+to three hundred dollars.
+
+95
+00:05:20,000 --> 00:05:22,920
+The typical long-video channel in my sample:
+
+96
+00:05:22,960 --> 00:05:24,600
+two hundred and thirty.
+
+97
+00:05:24,640 --> 00:05:27,000
+None of this includes your time.
+
+98
+00:05:27,040 --> 00:05:30,840
+And YouTube reviews every
+channel before it can earn money.
+
+99
+00:05:30,880 --> 00:05:33,560
+Approval is not guaranteed.
+
+100
+00:05:33,600 --> 00:05:37,240
+So here is where I land,
+based on these numbers.
+
+101
+00:05:37,280 --> 00:05:39,800
+AI drama as daily Shorts:
+
+102
+00:05:39,840 --> 00:05:40,760
+skip.
+
+103
+00:05:40,800 --> 00:05:46,760
+By these estimates, the middle of that
+crowd is spending more than it earns.
+
+104
+00:05:46,800 --> 00:05:50,440
+AI drama as long, full-story episodes:
+
+105
+00:05:50,480 --> 00:05:51,320
+wait.
+
+106
+00:05:51,360 --> 00:05:55,800
+The numbers are better, but the typical
+channel is still close to break-even.
+
+107
+00:05:55,840 --> 00:06:03,790
+It makes sense only if you already have a story worth
+forty minutes, and a budget you can afford to lose.
+
+108
+00:06:03,830 --> 00:06:10,360
+The eleven channels above one thousand dollars
+did not get there by following the crowd.
+
+109
+00:06:10,400 --> 00:06:12,600
+They got there with a story.
+
+110
+00:06:12,640 --> 00:06:13,800
+One more thing.
+
+111
+00:06:13,840 --> 00:06:17,080
+All of this is about the
+trend as a way to earn.
+
+112
+00:06:17,120 --> 00:06:24,760
+If you simply love telling stories, that is a
+different question, and a good reason to try.
+
+113
+00:06:24,800 --> 00:06:28,440
+As for me, I'm not starting
+an AI drama channel.
+
+114
+00:06:28,480 --> 00:06:29,560
+Not yet.
+
+115
+00:06:29,600 --> 00:06:33,320
+Next time, I'm looking at another
+trend everyone is talking about.
+
+116
+00:06:33,360 --> 00:06:35,000
+I'll share it the same way:
+
+117
+00:06:35,040 --> 00:06:39,560
+what I tried, what it cost,
+and what came out of it.
+
+118
+00:06:39,600 --> 00:06:42,680
+If that's useful to you,
+you're welcome to subscribe.
+
+119
+00:06:42,720 --> 00:06:45,520
+See you in the next one.
