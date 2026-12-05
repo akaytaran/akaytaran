@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ali Tutku 👋</h1>
+<h1 align="center">Hi, I'm Ali Tutku 👋 · The Worker Bee 🐝</h1>
 
 <p align="center">
   <b>Founder of Winvestour LLC</b> · I build complete software products with AI agents, from idea to production.
@@ -7,6 +7,24 @@
 <p align="center">
   <a href="https://www.winvestour.com"><img src="https://img.shields.io/badge/Website-Visit-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="mailto:akaytaran@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+---
+
+### 🐝 The Worker Bee (YouTube)
+
+On my channel **The Worker Bee** I look at ways to earn online. Sometimes I test them myself, sometimes I let the numbers speak, and I show the receipt either way.
+
+**Every video = one open skill.** The Claude workflow behind each video is published here, free and open source, so you can run the same process yourself.
+
+| Video | Skill |
+|---|---|
+| Everyone Is Starting an AI Drama Channel. I Ran the Numbers First. | coming with the video |
+
+If a skill saves you time, a ⭐ keeps the bee working.
+
+<p>
+  <a href="https://www.instagram.com/alikaytaran"><img src="https://img.shields.io/badge/Instagram-@alikaytaran-111111?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
 ---
