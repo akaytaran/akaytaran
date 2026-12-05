@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/the-worker-bee-banner.jpg" alt="The Worker Bee: Sometimes I test it myself. Sometimes the numbers speak." width="100%"></p>
+
 <h1 align="center">Hi, I'm Ali Tutku 👋 · The Worker Bee 🐝</h1>
 
 <p align="center">
