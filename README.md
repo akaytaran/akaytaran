@@ -2,6 +2,8 @@
 
 <h1 align="center">Ali Tutku · The Worker Bee</h1>
 
+<p align="center"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
+
 <p align="center">
   I run <a href="https://www.winvestour.com"><b>Winvestour</b></a>, a product company where AI agents do the engineering.<br>
   On <a href="https://www.youtube.com/@the-workerbee"><b>The Worker Bee</b></a> I look at ways to earn online: sometimes I test them myself,<br>
@@ -23,7 +25,7 @@ The working method for each video's topic is published in [**the-worker-bee-skil
 
 | Video | Skill |
 |---|---|
-| 001 · [What 134 AI Drama Channels Actually Earn](https://youtu.be/E_URs6mV_GM) | [ai-drama-channel](https://github.com/akaytaran/the-worker-bee-skills/tree/main/001-ai-drama-channel): prepare an AI drama channel, from "is it worth starting?" to a published first episode |
+| 001 · [What 134 AI Drama Channels Actually Earn](https://youtu.be/E_URs6mV_GM) | [ai-drama-channel](https://github.com/akaytaran/the-worker-bee-skills/tree/main/en/001-ai-drama-channel): prepare an AI drama channel, from "is it worth starting?" to a published first episode |
 
 If a skill saves you time, a ⭐ keeps the bee working.
 
