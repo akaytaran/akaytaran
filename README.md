@@ -1,37 +1,37 @@
-<p align="center"><img src="assets/the-worker-bee-banner.jpg" alt="The Worker Bee: Sometimes I test it myself. Sometimes the numbers speak." width="100%"></p>
+<p align="center"><img src="assets/the-worker-bee-comic-hero.jpg" alt="The Worker Bee. Sometimes I test it myself. Sometimes the numbers speak. By Ali Tutku, Winvestour." width="100%"></p>
 
-<h1 align="center">Hi, I'm Ali Tutku 👋 · The Worker Bee 🐝</h1>
+<h1 align="center">Ali Tutku · The Worker Bee</h1>
 
 <p align="center">
-  <b>Founder of Winvestour LLC</b> · I build complete software products with AI agents, from idea to production.
+  I run <a href="https://www.winvestour.com"><b>Winvestour</b></a>, a product company where AI agents do the engineering.<br>
+  On <a href="https://www.youtube.com/@the-workerbee"><b>The Worker Bee</b></a> I look at ways to earn online: sometimes I test them myself,<br>
+  sometimes I let the numbers speak, and I show the receipt either way.
 </p>
 
 <p align="center">
-  <a href="https://www.winvestour.com"><img src="https://img.shields.io/badge/Website-Visit-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="mailto:akaytaran@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.youtube.com/@the-workerbee"><img src="https://img.shields.io/badge/YouTube-The%20Worker%20Bee-FFC20E?style=for-the-badge&logo=youtube&logoColor=111111&labelColor=FFC20E&color=111111" alt="YouTube: The Worker Bee"></a>
+  <a href="https://github.com/akaytaran/the-worker-bee-skills"><img src="https://img.shields.io/badge/Open%20skills-Free-FFC20E?style=for-the-badge&logo=github&logoColor=111111&labelColor=FFC20E&color=111111" alt="Open skills"></a>
+  <a href="https://www.winvestour.com"><img src="https://img.shields.io/badge/Website-winvestour.com-FFC20E?style=for-the-badge&logoColor=111111&labelColor=FFC20E&color=111111" alt="Website"></a>
+  <a href="https://www.instagram.com/alikaytaran"><img src="https://img.shields.io/badge/Instagram-@alikaytaran-FFC20E?style=for-the-badge&logo=instagram&logoColor=111111&labelColor=FFC20E&color=111111" alt="Instagram"></a>
 </p>
 
 ---
 
-### 🐝 The Worker Bee (YouTube)
+<a href="https://github.com/akaytaran/the-worker-bee-skills"><img src="assets/the-worker-bee-comic-skills.jpg" alt="Every video leaves a skill behind. Free and open source." width="100%"></a>
 
-On my channel **The Worker Bee** I look at ways to earn online. Sometimes I test them myself, sometimes I let the numbers speak, and I show the receipt either way.
-
-**Every video = one open skill.** The Claude workflow behind each video is published here, free and open source, so you can run the same process yourself.
+The working method for each video's topic is published in [**the-worker-bee-skills**](https://github.com/akaytaran/the-worker-bee-skills), free and open source, so you can run the same process on your own idea. The skills are methods only; the channel's artwork, voice and data stay with the channel.
 
 | Video | Skill |
 |---|---|
-| Everyone Is Starting an AI Drama Channel. I Ran the Numbers First. | coming with the video |
+| 001 · [What 134 AI Drama Channels Actually Earn](https://youtu.be/E_URs6mV_GM) | [ai-drama-channel](https://github.com/akaytaran/the-worker-bee-skills/tree/main/001-ai-drama-channel): prepare an AI drama channel, from "is it worth starting?" to a published first episode |
 
 If a skill saves you time, a ⭐ keeps the bee working.
 
-<p>
-  <a href="https://www.instagram.com/alikaytaran"><img src="https://img.shields.io/badge/Instagram-@alikaytaran-111111?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-</p>
-
 ---
 
-### 🧭 What I do
+<a href="https://www.winvestour.com"><img src="assets/the-worker-bee-comic-winvestour.jpg" alt="Meanwhile, at Winvestour: my company. AI agents do the engineering, I own the product. Wommerce, Wocial, Winfluencers, Wellers." width="100%"></a>
+
+### What I do
 
 I started as a full-stack developer. Today I run a small company where **AI agents do the engineering and I own the product**. Every change ships through measured gates, so a claim only counts once a test has confirmed it.
 
@@ -42,7 +42,7 @@ I started as a full-stack developer. Today I run a small company where **AI agen
 
 ---
 
-### 🚀 Featured project
+### Featured project
 
 <table>
   <tr>
@@ -64,7 +64,7 @@ I started as a full-stack developer. Today I run a small company where **AI agen
 
 ---
 
-### 🏢 Live products at [Winvestour](https://www.winvestour.com)
+### Live products at [Winvestour](https://www.winvestour.com)
 
 <sub><i>Your whole business in one app.</i></sub>
 
@@ -79,7 +79,7 @@ I started as a full-stack developer. Today I run a small company where **AI agen
 
 ---
 
-### 🛠️ Tech I work with
+### Tech I work with
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
@@ -96,5 +96,5 @@ I started as a full-stack developer. Today I run a small company where **AI agen
 
 <p align="center">
   <i>"Measure first, then ship."</i><br>
-  📍 Türkiye · 🇬🇧 English · 🇹🇷 Türkçe
+  Türkiye · English · Türkçe
 </p>
