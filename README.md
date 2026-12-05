@@ -1,10 +1,11 @@
-<p align="center"><img src="assets/the-worker-bee-banner-v2.jpg" alt="The Worker Bee: Sometimes I test it myself. Sometimes the numbers speak." width="100%"></p>
+<p align="center"><img src="assets/the-worker-bee-comic-hero.jpg" alt="The Worker Bee. Sometimes I test it myself. Sometimes the numbers speak. By Ali Tutku, Winvestour." width="100%"></p>
 
 <h1 align="center">Ali Tutku · The Worker Bee</h1>
 
 <p align="center">
-  I look at ways to earn online. Sometimes I test them myself, sometimes I let the numbers speak,<br>
-  and I show the receipt either way.
+  I run <a href="https://www.winvestour.com"><b>Winvestour</b></a>, a product company where AI agents do the engineering.<br>
+  On <a href="https://www.youtube.com/@the-workerbee"><b>The Worker Bee</b></a> I look at ways to earn online: sometimes I test them myself,<br>
+  sometimes I let the numbers speak, and I show the receipt either way.
 </p>
 
 <p align="center">
@@ -16,19 +17,19 @@
 
 ---
 
-### Every video leaves a skill behind
+<a href="https://github.com/akaytaran/the-worker-bee-skills"><img src="assets/the-worker-bee-comic-skills.jpg" alt="Every video leaves a skill behind. Free and open source." width="100%"></a>
 
-The working method behind each video is published in [**the-worker-bee-skills**](https://github.com/akaytaran/the-worker-bee-skills), free and open source, so you can run the same process on your own topic. The skills are methods only; the channel's artwork, voice and data stay with the channel.
+The working method for each video's topic is published in [**the-worker-bee-skills**](https://github.com/akaytaran/the-worker-bee-skills), free and open source, so you can run the same process on your own idea. The skills are methods only; the channel's artwork, voice and data stay with the channel.
 
 | Video | Skill |
 |---|---|
-| 001 · What 134 AI Drama Channels Actually Earn | [niche-reality-check](https://github.com/akaytaran/the-worker-bee-skills/tree/main/001-niche-reality-check): check a niche before you spend money on it |
-| How the videos are checked | [narration-sync-and-layout-checks](https://github.com/akaytaran/the-worker-bee-skills/tree/main/narration-sync-and-layout-checks) |
-| How the videos are published | [youtube-launch-checklist](https://github.com/akaytaran/the-worker-bee-skills/tree/main/youtube-launch-checklist) |
+| 001 · [What 134 AI Drama Channels Actually Earn](https://youtu.be/E_URs6mV_GM) | [ai-drama-channel](https://github.com/akaytaran/the-worker-bee-skills/tree/main/001-ai-drama-channel): prepare an AI drama channel, from "is it worth starting?" to a published first episode |
 
 If a skill saves you time, a ⭐ keeps the bee working.
 
 ---
+
+<a href="https://www.winvestour.com"><img src="assets/the-worker-bee-comic-winvestour.jpg" alt="Meanwhile, at Winvestour: my company. AI agents do the engineering, I own the product. Wommerce, Wocial, Winfluencers, Wellers." width="100%"></a>
 
 ### What I do
 
