@@ -15,6 +15,8 @@
   <a href="https://github.com/akaytaran/the-worker-bee-skills"><img src="https://img.shields.io/badge/Open%20skills-Free-FFC20E?style=for-the-badge&logo=github&logoColor=111111&labelColor=FFC20E&color=111111" alt="Open skills"></a>
   <a href="https://www.winvestour.com"><img src="https://img.shields.io/badge/Website-winvestour.com-FFC20E?style=for-the-badge&logoColor=111111&labelColor=FFC20E&color=111111" alt="Website"></a>
   <a href="https://www.instagram.com/alikaytaran"><img src="https://img.shields.io/badge/Instagram-@alikaytaran-FFC20E?style=for-the-badge&logo=instagram&logoColor=111111&labelColor=FFC20E&color=111111" alt="Instagram"></a>
+  <a href="https://x.com/the_workerbee"><img src="https://img.shields.io/badge/X-@the__workerbee-FFC20E?style=for-the-badge&logo=x&logoColor=111111&labelColor=FFC20E&color=111111" alt="X"></a>
+  <a href="https://www.tiktok.com/@the_workerbee"><img src="https://img.shields.io/badge/TikTok-@the__workerbee-FFC20E?style=for-the-badge&logo=tiktok&logoColor=111111&labelColor=FFC20E&color=111111" alt="TikTok"></a>
 </p>
 
 ---
