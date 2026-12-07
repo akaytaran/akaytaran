@@ -47,28 +47,6 @@ I started as a full-stack developer. Today I run a small company where **AI agen
 
 ---
 
-### Featured project
-
-<table>
-  <tr>
-    <td>
-      <h4>🤖 <a href="https://github.com/akaytaran/winvestour-bot">winvestour-bot</a></h4>
-      An open-source, self-hosted crypto trading bot for Binance. You bring your own API keys.<br><br>
-      • An AI "brain" writes the trading rules, and a deterministic engine enforces them<br>
-      • Protection orders are required on every position, and a one-tap emergency stop needs no login<br>
-      • Runs on your own Vercel, Neon and Upstash accounts, with a cost of about $10 per month<br>
-      • Documentation in 7 languages<br><br>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-      <img src="https://img.shields.io/badge/Binance%20API-F0B90B?style=flat-square&logo=binance&logoColor=black">
-      <img src="https://img.shields.io/badge/Claude%20AI-D97757?style=flat-square&logo=anthropic&logoColor=white">
-    </td>
-  </tr>
-</table>
-
----
-
 ### Live products at [Winvestour](https://www.winvestour.com)
 
 <sub><i>Your whole business in one app.</i></sub>
@@ -81,6 +59,20 @@ I started as a full-stack developer. Today I run a small company where **AI agen
 | 💼 **[Wellers](https://www.winvestour.com/en/wellers)** | Reseller program: sell Winvestour's e-commerce and domain products and earn recurring commission |
 
 **In development:** 🏨 **Xenido**, a digital guest experience and operations platform for hotels.
+
+---
+
+### Earlier projects
+
+<details>
+<summary>Open-source projects from before The Worker Bee (2)</summary>
+
+- 📚 [**ogrenci-gelisim-sistemi**](https://github.com/akaytaran/ogrenci-gelisim-sistemi): a Claude skill that builds a student's whole week with the family (Turkish)
+- 🤖 [**winvestour-bot**](https://github.com/akaytaran/winvestour-bot): a self-hosted crypto trading bot for Binance; you bring your own keys
+
+</details>
+
+[All earlier projects →](earlier-projects.md)
 
 ---
 

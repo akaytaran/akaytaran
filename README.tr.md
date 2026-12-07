@@ -47,28 +47,6 @@ Bir skill sana zaman kazandırdıysa, bir ⭐ arıyı çalıştırmaya devam ett
 
 ---
 
-### Öne çıkan proje
-
-<table>
-  <tr>
-    <td>
-      <h4>🤖 <a href="https://github.com/akaytaran/winvestour-bot">winvestour-bot</a></h4>
-      Binance için açık kaynak, kendi sunucunda çalışan bir kripto alım satım botu. API anahtarlarını sen getirirsin.<br><br>
-      • Alım satım kurallarını bir yapay zekâ "beyni" yazar, kuralları deterministik bir motor uygular<br>
-      • Her pozisyonda koruma emri zorunludur; tek dokunuşla acil durdurma için giriş gerekmez<br>
-      • Kendi Vercel, Neon ve Upstash hesaplarında çalışır; maliyeti ayda yaklaşık 10 dolar<br>
-      • 7 dilde dokümantasyon<br><br>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-      <img src="https://img.shields.io/badge/Binance%20API-F0B90B?style=flat-square&logo=binance&logoColor=black">
-      <img src="https://img.shields.io/badge/Claude%20AI-D97757?style=flat-square&logo=anthropic&logoColor=white">
-    </td>
-  </tr>
-</table>
-
----
-
 ### [Winvestour](https://www.winvestour.com) üzerindeki canlı ürünler
 
 <sub><i>Bütün işin tek uygulamada.</i></sub>
@@ -81,6 +59,20 @@ Bir skill sana zaman kazandırdıysa, bir ⭐ arıyı çalıştırmaya devam ett
 | 💼 **[Wellers](https://www.winvestour.com/en/wellers)** | Bayilik programı: Winvestour'un e-ticaret ve alan adı ürünlerini sat, düzenli komisyon kazan |
 
 **Geliştiriliyor:** 🏨 **Xenido**, oteller için dijital misafir deneyimi ve operasyon platformu.
+
+---
+
+### Önceki projeler
+
+<details>
+<summary>The Worker Bee'den önceki açık kaynak projeler (2)</summary>
+
+- 📚 [**ogrenci-gelisim-sistemi**](https://github.com/akaytaran/ogrenci-gelisim-sistemi): bir öğrencinin bütün haftasını aileyle birlikte kuran Claude skill'i
+- 🤖 [**winvestour-bot**](https://github.com/akaytaran/winvestour-bot): Binance için kendi sunucunda çalışan kripto botu; anahtarları sen getirirsin
+
+</details>
+
+[Bütün önceki projeler →](earlier-projects.tr.md)
 
 ---
 
