@@ -1,3 +1,5 @@
+<img src="assets/earlier-projects-tr.jpg" alt="Önceki projeler: The Worker Bee'den önce, bir eğitim skill'i ve bir kripto botu, hâlâ açık kaynak" width="100%">
+
 # Önceki projeler
 
 [English](earlier-projects.md) · **Türkçe** · [← Profile dön](README.tr.md)

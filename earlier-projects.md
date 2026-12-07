@@ -1,3 +1,5 @@
+<img src="assets/earlier-projects.jpg" alt="Earlier projects: before The Worker Bee, an education skill and a crypto bot, still open source" width="100%">
+
 # Earlier projects
 
 **English** · [Türkçe](earlier-projects.tr.md) · [← Back to profile](README.md)

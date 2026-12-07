@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/the-worker-bee-comic-hero.jpg" alt="The Worker Bee. Sometimes I test it myself. Sometimes the numbers speak. By Ali Tutku, Winvestour." width="100%"></p>
+<p align="center"><img src="assets/the-worker-bee-comic-hero.jpg" alt="Comic strip: Sometimes I test it myself. Sometimes the numbers speak. Ways to earn online, checked against real numbers. Ali Tutku, Winvestour." width="100%"></p>
 
 <h1 align="center">Ali Tutku · The Worker Bee</h1>
 
