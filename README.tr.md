@@ -2,7 +2,7 @@
 
 <h1 align="center">Ali Tutku · The Worker Bee</h1>
 
-<p align="center"><img src="assets/flag-us.png" width="21" height="14" alt="US flag"> <a href="README.md">English</a> · <img src="assets/flag-tr.png" width="21" height="14" alt="Türk bayrağı"> <b>Türkçe</b></p>
+<p align="center"><a href="README.md">English</a> · <b>Türkçe</b></p>
 
 <p align="center">
   Mühendisliği yapay zekâ ajanlarının yaptığı bir ürün şirketi olan <a href="https://www.winvestour.com"><b>Winvestour</b></a>'u yönetiyorum.<br>
