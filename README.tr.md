@@ -38,7 +38,7 @@ Bir skill sana zaman kazandırdıysa, bir ⭐ arıyı çalıştırmaya devam ett
 
 ### Ne yapıyorum
 
-İşe full-stack geliştirici olarak başladım. Bugün **mühendisliği yapay zekâ ajanlarının yaptığı, ürünün sahibinin ben olduğum** küçük bir şirket yönetiyorum. Her değişiklik ölçülen kapılardan geçerek yayına çıkar; bir iddia ancak bir test onu doğruladığında sayılır.
+İşe full-stack geliştirici olarak başladım. Bugün **mühendisliği yapay zekâ ajanlarının yaptığı, ürünün sahibinin ben olduğum** Winvestour'u yönetiyorum. Her değişiklik ölçülen kapılardan geçerek yayına çıkar; bir iddia ancak bir test onu doğruladığında sayılır.
 
 - 🏗️ **Ürün kurucusu:** ürünleri baştan sona ele alıyorum: mimari, güvenlik, maliyet ve lansman.
 - 🤖 **Yapay zekâ temelli iş akışı:** tek bir işletim modeli altında, yapılandırılmış bir yapay zekâ ajanları ekibiyle çalışıyorum (mühendislik, kalite, finans, pazarlama).
