@@ -2,7 +2,7 @@
 
 # Earlier projects
 
-**English** · [Türkçe](earlier-projects.tr.md) · [← Back to profile](README.md)
+<img src="assets/flag-us.png" width="21" height="14" alt="US flag"> **English** · <img src="assets/flag-tr.png" width="21" height="14" alt="Türk bayrağı"> [Türkçe](earlier-projects.tr.md) · [← Back to profile](README.md)
 
 Before [The Worker Bee](https://www.youtube.com/@the-workerbee), I published a few open-source projects of my own. They are not part of the channel and are not updated on the channel's schedule, but they stay public for anyone who finds them useful.
 

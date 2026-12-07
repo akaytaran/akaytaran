@@ -2,7 +2,7 @@
 
 <h1 align="center">Ali Tutku · The Worker Bee</h1>
 
-<p align="center"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
+<p align="center"><img src="assets/flag-us.png" width="21" height="14" alt="US flag"> <b>English</b> · <img src="assets/flag-tr.png" width="21" height="14" alt="Türk bayrağı"> <a href="README.tr.md">Türkçe</a></p>
 
 <p align="center">
   I run <a href="https://www.winvestour.com"><b>Winvestour</b></a>, a product company where AI agents do the engineering.<br>
