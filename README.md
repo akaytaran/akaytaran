@@ -27,6 +27,7 @@ The working method for each video's topic is published in [**the-worker-bee-skil
 
 | Video | Skill |
 |---|---|
+| 003 · [GTA 6 Is Keeping a File on You. Think Twice Before You Rob.](https://www.youtube.com/@the-workerbee) | [privacy-policy-reader](https://github.com/akaytaran/the-worker-bee-skills/tree/main/en/003-privacy-policy-reader): read the privacy policy of any game or app and get a one-page report of what is collected, who gets it and what you can do |
 | 002 · [I Built a Newspaper Simulator With AI](https://youtu.be/3EH7MvNWYb4) | [profession-sim-game](https://github.com/akaytaran/the-worker-bee-skills/tree/main/en/002-profession-sim-game): turn a job you know from the inside into a hands-on simulation game with Claude and Unity, from design document to playable demo |
 | 001 · [What 134 AI Drama Channels Actually Earn](https://youtu.be/E_URs6mV_GM) | [ai-drama-channel](https://github.com/akaytaran/the-worker-bee-skills/tree/main/en/001-ai-drama-channel): prepare an AI drama channel, from "is it worth starting?" to a published first episode |
 

@@ -27,6 +27,7 @@ Her videonun konusunun çalışma yöntemi [**the-worker-bee-skills**](https://g
 
 | Video | Skill |
 |---|---|
+| 003 · [GTA 6 hepimizi fişliyor. Soygun yaparken iki kere düşün.](https://www.youtube.com/@the-workerbee) | [gizlilik-politikasi-okuyucu](https://github.com/akaytaran/the-worker-bee-skills/tree/main/tr/003-gizlilik-politikasi-okuyucu): herhangi bir oyunun ya da uygulamanın gizlilik politikasını okur; neyin toplandığını, kime gittiğini ve ne yapabileceğini tek sayfada verir |
 | 002 · [Yapay zekâyla bir gazete simülasyonu yaptım](https://youtu.be/3EH7MvNWYb4) | [meslekten-simulasyon-oyunu](https://github.com/akaytaran/the-worker-bee-skills/tree/main/tr/002-meslekten-simulasyon-oyunu): içinden bildiğin bir mesleği Claude ve Unity ile elle oynanan bir simülasyon oyununa çevirir, tasarım belgesinden oynanabilir demoya kadar |
 | 001 · [134 Yapay Zekâ Dizi Kanalı Gerçekte Ne Kazanıyor](https://youtu.be/E_URs6mV_GM) | [yapay-zeka-dizi-kanali](https://github.com/akaytaran/the-worker-bee-skills/tree/main/tr/001-yapay-zeka-dizi-kanali): yapay zekâ dizi kanalını "başlamaya değer mi?" sorusundan yayımlanmış ilk bölüme kadar hazırlar |
 
