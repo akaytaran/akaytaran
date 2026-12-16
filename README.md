@@ -27,6 +27,7 @@ The working method for each video's topic is published in [**the-worker-bee-skil
 
 | Video | Skill |
 |---|---|
+| 005 · When did the jury play GTA 6? | [award-timeline](https://github.com/akaytaran/the-worker-bee-skills/tree/main/en/005-award-timeline) · Check voting dates and try the offline playtime calculator. |
 | 004 · ["Make Money With AI" Videos: Who's Really Making the Money?](https://youtu.be/xFFM8-mjk_Y) | [who-gets-paid](https://github.com/akaytaran/the-worker-bee-skills/tree/main/en/004-who-gets-paid): check a "make money with X" video or niche: what the experiment made, what the link below it pays, and who really gets the money |
 | 003 · [GTA 6 Is Keeping a File on You. Think Twice Before You Rob.](https://www.youtube.com/@the-workerbee) | [privacy-policy-reader](https://github.com/akaytaran/the-worker-bee-skills/tree/main/en/003-privacy-policy-reader): read the privacy policy of any game or app and get a one-page report of what is collected, who gets it and what you can do |
 | 002 · [I Built a Newspaper Simulator With AI](https://youtu.be/3EH7MvNWYb4) | [profession-sim-game](https://github.com/akaytaran/the-worker-bee-skills/tree/main/en/002-profession-sim-game): turn a job you know from the inside into a hands-on simulation game with Claude and Unity, from design document to playable demo |
