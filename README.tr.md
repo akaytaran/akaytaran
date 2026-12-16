@@ -27,7 +27,7 @@ Her videonun konusunun çalışma yöntemi [**the-worker-bee-skills**](https://g
 
 | Video | Skill |
 |---|---|
-| 005 · Jüri GTA 6’yı ne ara oynadı? | [odul-takvimi](https://github.com/akaytaran/the-worker-bee-skills/tree/main/tr/005-odul-takvimi) · Oylama tarihlerini kontrol et, çevrimdışı süre hesabını dene. |
+| 005 · [Jüri GTA 6’yı Ne Ara Oynadı?](https://youtu.be/XTFkceYXaMA) | [odul-takvimi](https://github.com/akaytaran/the-worker-bee-skills/tree/main/tr/005-odul-takvimi) · Oylama tarihlerini kontrol et, çevrimdışı süre hesabını dene. |
 | 004 · ["Yapay zekâyla para kazan" videoları: Asıl para kazanan kim?](https://youtu.be/xFFM8-mjk_Y) | [asil-kim-kazaniyor](https://github.com/akaytaran/the-worker-bee-skills/tree/main/tr/004-asil-kim-kazaniyor): bir "X ile para kazan" videosunu ya da nişi kontrol eder; denemenin ne kazandırdığını, altındaki linkin ne ödediğini ve parayı asıl kimin aldığını gösterir |
 | 003 · [GTA 6 hepimizi fişliyor. Soygun yaparken iki kere düşün.](https://www.youtube.com/@the-workerbee) | [gizlilik-politikasi-okuyucu](https://github.com/akaytaran/the-worker-bee-skills/tree/main/tr/003-gizlilik-politikasi-okuyucu): herhangi bir oyunun ya da uygulamanın gizlilik politikasını okur; neyin toplandığını, kime gittiğini ve ne yapabileceğini tek sayfada verir |
 | 002 · [Yapay zekâyla bir gazete simülasyonu yaptım](https://youtu.be/3EH7MvNWYb4) | [meslekten-simulasyon-oyunu](https://github.com/akaytaran/the-worker-bee-skills/tree/main/tr/002-meslekten-simulasyon-oyunu): içinden bildiğin bir mesleği Claude ve Unity ile elle oynanan bir simülasyon oyununa çevirir, tasarım belgesinden oynanabilir demoya kadar |
