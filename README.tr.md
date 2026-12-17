@@ -65,20 +65,6 @@ Bir skill sana zaman kazandırdıysa, bir ⭐ arıyı çalıştırmaya devam ett
 
 ---
 
-### Önceki projeler
-
-<details>
-<summary>The Worker Bee'den önceki açık kaynak projeler (2)</summary>
-
-- 📚 [**ogrenci-gelisim-sistemi**](https://github.com/akaytaran/ogrenci-gelisim-sistemi): bir öğrencinin bütün haftasını aileyle birlikte kuran Claude skill'i
-- 🤖 [**winvestour-bot**](https://github.com/akaytaran/winvestour-bot): Binance için kendi sunucunda çalışan kripto botu; anahtarları sen getirirsin
-
-</details>
-
-[Bütün önceki projeler →](earlier-projects.tr.md)
-
----
-
 ### Çalıştığım teknolojiler
 
 <p>

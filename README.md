@@ -65,20 +65,6 @@ I started as a full-stack developer. Today I run **Winvestour**, where **AI agen
 
 ---
 
-### Earlier projects
-
-<details>
-<summary>Open-source projects from before The Worker Bee (2)</summary>
-
-- 📚 [**ogrenci-gelisim-sistemi**](https://github.com/akaytaran/ogrenci-gelisim-sistemi): a Claude skill that builds a student's whole week with the family (Turkish)
-- 🤖 [**winvestour-bot**](https://github.com/akaytaran/winvestour-bot): a self-hosted crypto trading bot for Binance; you bring your own keys
-
-</details>
-
-[All earlier projects →](earlier-projects.md)
-
----
-
 ### Tech I work with
 
 <p>
